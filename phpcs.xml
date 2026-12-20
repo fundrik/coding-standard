@@ -68,4 +68,8 @@
 		<exclude-pattern>tests/*</exclude-pattern>
 		<exclude-pattern>FundrikStandard/*</exclude-pattern>
 	</rule>
+
+	<rule ref="WordPress.Security.EscapeOutput.ExceptionNotEscaped">
+		<exclude-pattern>tests/*</exclude-pattern>
+	</rule>
 </ruleset>
