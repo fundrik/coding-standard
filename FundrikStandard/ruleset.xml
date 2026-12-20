@@ -270,8 +270,6 @@
 		<exclude name="Squiz.Commenting.FileComment.MissingPackageTag"/>
 		<!-- Disable check for missing file comment -->
 		<exclude name="Squiz.Commenting.FileComment.Missing"/>
-		<!-- @see https://github.com/WordPress/wordpress-develop/pull/5136 -->
-		<exclude name="WordPress.Security.EscapeOutput.ExceptionNotEscaped"/>
 		<!-- Disable check for Yoda comparison -->
 		<exclude name="WordPress.PHP.YodaConditions.NotYoda"/>
 		<!-- Disable check for arrow (=>) alignment in associative arrays -->
